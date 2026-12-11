@@ -1,0 +1,4818 @@
+[
+  {
+    "id": 1,
+    "name": "PM Scholarship Scheme",
+    "ministry": "Ministry of Defence",
+    "level": "Central",
+    "category": "Education",
+    "description": "Financial assistance for higher education to wards of Ex-servicemen/serving personnel.",
+    "benefits": "Rs. 2500-3000 per month scholarship",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 30,
+      "gender": "Any",
+      "income_max": 800000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Undergraduate",
+        "Postgraduate",
+        "Professional Degree"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Ex-servicemen ID",
+      "Admission Proof",
+      "Income Certificate"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "scholarship",
+      "defence",
+      "student"
+    ],
+    "official_url": "https://ksb.gov.in/pm-scholarship-scheme.htm"
+  },
+  {
+    "id": 2,
+    "name": "National Means-cum-Merit Scholarship",
+    "ministry": "Ministry of Education",
+    "level": "Central",
+    "category": "Education",
+    "description": "Scholarship for meritorious students of economically weaker sections to prevent dropout at class 8.",
+    "benefits": "Rs. 12000 per year",
+    "eligibility": {
+      "min_age": 13,
+      "max_age": 16,
+      "gender": "Any",
+      "income_max": 350000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Class 9-12"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "scholarship",
+      "school",
+      "merit"
+    ],
+    "official_url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": 3,
+    "name": "Post Matric Scholarship for SC Students",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Education",
+    "description": "Scholarship for SC students studying post matriculation/secondary stage.",
+    "benefits": "Full tuition fee + maintenance allowance",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 35,
+      "gender": "Any",
+      "income_max": 250000,
+      "social_category": [
+        "SC"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "scholarship",
+      "sc",
+      "student"
+    ],
+    "official_url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": 4,
+    "name": "Post Matric Scholarship for ST Students",
+    "ministry": "Ministry of Tribal Affairs",
+    "level": "Central",
+    "category": "Education",
+    "description": "Financial assistance for ST students pursuing post-matric education.",
+    "benefits": "Full tuition fee + maintenance allowance",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 35,
+      "gender": "Any",
+      "income_max": 250000,
+      "social_category": [
+        "ST"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "scholarship",
+      "st",
+      "student"
+    ],
+    "official_url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": 5,
+    "name": "Beti Bachao Beti Padhao",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Education",
+    "description": "Scheme to improve child sex ratio and promote education of girl child.",
+    "benefits": "Awareness support, school incentives for girl child",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 18,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "girl child",
+      "education",
+      "women"
+    ],
+    "official_url": "https://wcd.nic.in/bbbp-schemes"
+  },
+  {
+    "id": 6,
+    "name": "Sukanya Samriddhi Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Education/Savings",
+    "description": "Small savings scheme for the girl child to fund her education and marriage.",
+    "benefits": "High interest rate savings account, tax benefits",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 10,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Birth Certificate of Girl Child",
+      "Aadhaar of Guardian",
+      "Address Proof"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "savings",
+      "girl child"
+    ],
+    "official_url": "https://www.indiapost.gov.in/Financial/pages/content/sukanya-samriddhi-account.aspx"
+  },
+  {
+    "id": 7,
+    "name": "National Fellowship for OBC Students",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Education",
+    "description": "Fellowship for OBC students pursuing M.Phil/PhD.",
+    "benefits": "Monthly fellowship + contingency grant",
+    "eligibility": {
+      "min_age": 21,
+      "max_age": 35,
+      "gender": "Any",
+      "income_max": 600000,
+      "social_category": [
+        "OBC"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "M.Phil",
+        "PhD"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "fellowship",
+      "obc",
+      "research"
+    ],
+    "official_url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": 8,
+    "name": "Pragati Scholarship for Girls (AICTE)",
+    "ministry": "Ministry of Education",
+    "level": "Central",
+    "category": "Education",
+    "description": "Scholarship to support technical education of girl students.",
+    "benefits": "Rs. 50000 per year",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 30,
+      "gender": "Female",
+      "income_max": 800000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Diploma",
+        "Undergraduate"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "scholarship",
+      "technical",
+      "girls"
+    ],
+    "official_url": "https://www.aicte-pragati-saksham-gov.in/"
+  },
+  {
+    "id": 9,
+    "name": "Saksham Scholarship for Specially Abled",
+    "ministry": "Ministry of Education",
+    "level": "Central",
+    "category": "Education",
+    "description": "Scholarship for differently-abled students in technical education.",
+    "benefits": "Rs. 50000 per year",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 30,
+      "gender": "Any",
+      "income_max": 800000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "scholarship",
+      "disability",
+      "technical"
+    ],
+    "official_url": "https://www.aicte-pragati-saksham-gov.in/"
+  },
+  {
+    "id": 10,
+    "name": "Mid-Day Meal Scheme (PM POSHAN)",
+    "ministry": "Ministry of Education",
+    "level": "Central",
+    "category": "Education/Nutrition",
+    "description": "Free nutritious meals for school children to improve enrolment and nutrition.",
+    "benefits": "Free daily cooked meal at school",
+    "eligibility": {
+      "min_age": 5,
+      "max_age": 14,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Class 1-8"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": true,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "nutrition",
+      "school"
+    ],
+    "official_url": "https://pmposhan.education.gov.in/"
+  },
+  {
+    "id": 11,
+    "name": "PM Kisan Samman Nidhi",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Income support to all landholding farmer families.",
+    "benefits": "Rs. 6000 per year in 3 installments",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Records",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "income support"
+    ],
+    "official_url": "https://pmkisan.gov.in/"
+  },
+  {
+    "id": 12,
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Crop insurance scheme protecting farmers against crop loss/damage.",
+    "benefits": "Insurance cover with subsidized premium",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Records",
+      "Sowing Certificate",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "insurance"
+    ],
+    "official_url": "https://pmfby.gov.in/"
+  },
+  {
+    "id": 13,
+    "name": "Kisan Credit Card Scheme",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Easy access to credit for farmers for agricultural needs.",
+    "benefits": "Short-term credit up to Rs. 3 lakh at subsidized interest",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 75,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "credit"
+    ],
+    "official_url": "https://www.jansamarth.in/"
+  },
+  {
+    "id": 14,
+    "name": "Soil Health Card Scheme",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Provides soil nutrient status and fertilizer recommendations to farmers.",
+    "benefits": "Free soil testing and health card",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "soil"
+    ],
+    "official_url": "https://soilhealth.dac.gov.in/"
+  },
+  {
+    "id": 15,
+    "name": "PM Krishi Sinchai Yojana",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Scheme to expand irrigation coverage and improve water use efficiency.",
+    "benefits": "Subsidy on micro-irrigation equipment",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "irrigation"
+    ],
+    "official_url": "https://pmksy.gov.in/"
+  },
+  {
+    "id": 16,
+    "name": "Rashtriya Krishi Vikas Yojana",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Incentivizes states to increase investment in agriculture.",
+    "benefits": "Financial assistance for agri infrastructure projects",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "infrastructure"
+    ],
+    "official_url": "https://rkvy.nic.in/"
+  },
+  {
+    "id": 17,
+    "name": "National Livestock Mission",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Sustainable development of livestock sector including poultry, goat, sheep.",
+    "benefits": "Subsidy for entrepreneurship in livestock rearing",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Farmer",
+        "Livestock Rearer"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "livestock",
+      "farmer"
+    ],
+    "official_url": "https://dahd.nic.in/schemes/programmes/national-livestock-mission"
+  },
+  {
+    "id": 18,
+    "name": "Gujarat Krishi Mahotsav Assistance",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Agriculture",
+    "description": "State scheme supporting Gujarat farmers with modern farming inputs.",
+    "benefits": "Subsidy on seeds, equipment and training",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "gujarat"
+    ],
+    "official_url": "https://ikhedut.gujarat.gov.in/"
+  },
+  {
+    "id": 19,
+    "name": "e-NAM (National Agriculture Market)",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Online trading platform for agricultural commodities for better price discovery.",
+    "benefits": "Access to pan-India electronic mandi network",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "market"
+    ],
+    "official_url": "https://www.enam.gov.in/"
+  },
+  {
+    "id": 20,
+    "name": "PM Kisan Maandhan Yojana",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture/Pension",
+    "description": "Pension scheme for small and marginal farmers.",
+    "benefits": "Rs. 3000 monthly pension after age 60",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "gender": "Any",
+      "income_max": 200000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "pension"
+    ],
+    "official_url": "https://maandhan.in/"
+  },
+  {
+    "id": 21,
+    "name": "Paramparagat Krishi Vikas Yojana",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Promotes organic farming practices among farmer clusters.",
+    "benefits": "Financial support of Rs. 50000/hectare over 3 years",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "organic",
+      "farmer"
+    ],
+    "official_url": "https://pgsindia-ncof.gov.in/PKVY/index.aspx"
+  },
+  {
+    "id": 22,
+    "name": "Agriculture Infrastructure Fund",
+    "ministry": "Ministry of Agriculture",
+    "level": "Central",
+    "category": "Agriculture",
+    "description": "Financing facility for post-harvest management infrastructure.",
+    "benefits": "Interest subvention of 3% on loans up to Rs. 2 crore",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Farmer",
+        "FPO",
+        "Agri-entrepreneur"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "infrastructure",
+      "farmer"
+    ],
+    "official_url": "https://agriinfra.dac.gov.in/"
+  },
+  {
+    "id": 23,
+    "name": "Ayushman Bharat PM-JAY",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Health insurance covering secondary and tertiary hospitalization.",
+    "benefits": "Rs. 5 lakh health cover per family per year",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 250000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "health insurance",
+      "bpl"
+    ],
+    "official_url": "https://pmjay.gov.in/"
+  },
+  {
+    "id": 24,
+    "name": "Janani Suraksha Yojana",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Safe motherhood intervention promoting institutional delivery among poor pregnant women.",
+    "benefits": "Cash assistance for institutional delivery",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": 250000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "maternity",
+      "women"
+    ],
+    "official_url": "https://nhm.gov.in/"
+  },
+  {
+    "id": 25,
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Health",
+    "description": "Maternity benefit for pregnant and lactating mothers.",
+    "benefits": "Rs. 5000 in installments for first living child",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "maternity",
+      "women"
+    ],
+    "official_url": "https://pmmvy.wcd.gov.in/"
+  },
+  {
+    "id": 26,
+    "name": "National Health Mission",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Universal access to equitable, affordable healthcare services.",
+    "benefits": "Free diagnostics, medicines at public health facilities",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "health",
+      "universal"
+    ],
+    "official_url": "https://nhm.gov.in/"
+  },
+  {
+    "id": 27,
+    "name": "Rashtriya Bal Swasthya Karyakram",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Child health screening and early intervention services.",
+    "benefits": "Free screening & treatment for birth defects, deficiencies",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 18,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "child health"
+    ],
+    "official_url": "https://nhm.gov.in/"
+  },
+  {
+    "id": 28,
+    "name": "PM National Dialysis Programme",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Free dialysis services for poor patients at district hospitals.",
+    "benefits": "Free dialysis sessions",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 250000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "health",
+      "dialysis"
+    ],
+    "official_url": "https://nhm.gov.in/"
+  },
+  {
+    "id": 29,
+    "name": "Mission Indradhanush",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Immunization program to cover unvaccinated/partially vaccinated children and pregnant women.",
+    "benefits": "Free vaccination",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 2,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "immunization",
+      "child"
+    ],
+    "official_url": "https://main.mohfw.gov.in/"
+  },
+  {
+    "id": 30,
+    "name": "Gujarat Mukhyamantri Amrutam Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Health",
+    "description": "Cashless health insurance for BPL and lower middle-class families in Gujarat.",
+    "benefits": "Cover up to Rs. 5 lakh for treatment",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 400000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "health insurance",
+      "gujarat"
+    ],
+    "official_url": "https://www.magujarat.com/"
+  },
+  {
+    "id": 31,
+    "name": "National Programme for Elderly (NPHCE)",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Dedicated healthcare facilities for senior citizens.",
+    "benefits": "Free geriatric OPD, medicines and aids",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "senior citizen",
+      "health"
+    ],
+    "official_url": "https://main.mohfw.gov.in/services/programmes/national-programme-health-care-elderly-nphce"
+  },
+  {
+    "id": 32,
+    "name": "PM Surakshit Matritva Abhiyan",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "Free ante-natal checkups for pregnant women on 9th of every month.",
+    "benefits": "Free ANC checkups",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "maternity"
+    ],
+    "official_url": "https://pmsma.mohfw.gov.in/"
+  },
+  {
+    "id": 33,
+    "name": "Deendayal Antyodaya Yojana Health Cover",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Health",
+    "description": "Health support component for self-help group members below poverty line.",
+    "benefits": "Subsidized health check-ups",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 200000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "health",
+      "shg"
+    ],
+    "official_url": "https://nrlm.gov.in/"
+  },
+  {
+    "id": 34,
+    "name": "National Tobacco Control Programme",
+    "ministry": "Ministry of Health",
+    "level": "Central",
+    "category": "Health",
+    "description": "De-addiction and awareness support against tobacco use.",
+    "benefits": "Free counselling & de-addiction support",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "health",
+      "de-addiction"
+    ],
+    "official_url": "https://ntcp.mohfw.gov.in/"
+  },
+  {
+    "id": 35,
+    "name": "PM Kaushal Vikas Yojana",
+    "ministry": "Ministry of Skill Development",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Free skill training and certification for youth to improve employability.",
+    "benefits": "Free training + certificate + placement assistance",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 45,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "skill",
+      "employment",
+      "youth"
+    ],
+    "official_url": "https://www.pmkvyofficial.org/"
+  },
+  {
+    "id": 36,
+    "name": "MGNREGA",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Guarantees 100 days of wage employment per year to rural households.",
+    "benefits": "100 days guaranteed wage employment",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Rural Labourer",
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "employment",
+      "rural"
+    ],
+    "official_url": "https://nrega.nic.in/"
+  },
+  {
+    "id": 37,
+    "name": "PM Employment Generation Programme",
+    "ministry": "Ministry of MSME",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Credit-linked subsidy for setting up micro-enterprises.",
+    "benefits": "Subsidy up to 35% of project cost",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 50,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Class 8 pass"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "self-employment",
+      "msme"
+    ],
+    "official_url": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+  },
+  {
+    "id": 38,
+    "name": "Startup India Seed Fund Scheme",
+    "ministry": "Ministry of Commerce",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Financial assistance to startups for proof of concept and market entry.",
+    "benefits": "Grant/debt up to Rs. 20 lakh",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "startup",
+      "entrepreneur"
+    ],
+    "official_url": "https://seedfund.startupindia.gov.in/"
+  },
+  {
+    "id": 39,
+    "name": "Stand Up India Scheme",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Bank loans for SC/ST and women entrepreneurs to set up greenfield enterprises.",
+    "benefits": "Loan between Rs. 10 lakh to Rs. 1 crore",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "SC",
+        "ST"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "entrepreneur",
+      "sc",
+      "st",
+      "women"
+    ],
+    "official_url": "https://www.standupmitra.in/"
+  },
+  {
+    "id": 40,
+    "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Skill training for rural poor youth for placement in the private sector.",
+    "benefits": "Free residential skill training + placement",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 35,
+      "gender": "Any",
+      "income_max": 200000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Rural Youth"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "skill",
+      "rural",
+      "youth"
+    ],
+    "official_url": "https://ddugky.gov.in/"
+  },
+  {
+    "id": 41,
+    "name": "Atmanirbhar Bharat Rozgar Yojana",
+    "ministry": "Ministry of Labour",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Incentive to employers for creating new employment.",
+    "benefits": "EPF contribution support for new employees",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "employment",
+      "epf"
+    ],
+    "official_url": "https://labour.gov.in/abry"
+  },
+  {
+    "id": 42,
+    "name": "National Career Service Scheme",
+    "ministry": "Ministry of Labour",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Online job matching and career counselling platform.",
+    "benefits": "Free job matching, career counselling",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "employment",
+      "career"
+    ],
+    "official_url": "https://www.ncs.gov.in/"
+  },
+  {
+    "id": 43,
+    "name": "Mudra Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Collateral-free loans to micro/small enterprises.",
+    "benefits": "Loan up to Rs. 10 lakh",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur",
+        "Small Business Owner"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "loan",
+      "msme",
+      "entrepreneur"
+    ],
+    "official_url": "https://www.mudra.org.in/"
+  },
+  {
+    "id": 44,
+    "name": "Gujarat Mukhyamantri Yuva Swavalamban Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Employment",
+    "description": "Financial help for higher education & self-employment of Gujarat youth.",
+    "benefits": "Tuition fee assistance and loan subsidy",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 30,
+      "gender": "Any",
+      "income_max": 600000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "youth",
+      "gujarat",
+      "education"
+    ],
+    "official_url": "https://mysy.guj.nic.in/"
+  },
+  {
+    "id": 45,
+    "name": "PM SVANidhi",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Micro-credit facility for street vendors.",
+    "benefits": "Working capital loan up to Rs. 50000",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Street Vendor"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "street vendor",
+      "loan"
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in/"
+  },
+  {
+    "id": 46,
+    "name": "Skill India Digital Hub",
+    "ministry": "Ministry of Skill Development",
+    "level": "Central",
+    "category": "Employment",
+    "description": "Digital platform for skilling, upskilling and job opportunities.",
+    "benefits": "Free access to skilling courses & job listings",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "skill",
+      "digital"
+    ],
+    "official_url": "https://www.skillindiadigital.gov.in/"
+  },
+  {
+    "id": 47,
+    "name": "PM Awas Yojana (Urban)",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Affordable housing for urban poor and middle-income groups.",
+    "benefits": "Interest subsidy on home loans / financial assistance",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 1800000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "urban"
+    ],
+    "official_url": "https://pmaymis.gov.in/"
+  },
+  {
+    "id": 48,
+    "name": "PM Awas Yojana (Gramin)",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Housing for rural houseless and those living in kutcha houses.",
+    "benefits": "Financial assistance of Rs. 1.2 lakh for house construction",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Rural Household"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "rural"
+    ],
+    "official_url": "https://pmayg.nic.in/"
+  },
+  {
+    "id": 49,
+    "name": "Credit Linked Subsidy Scheme (CLSS)",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Interest subsidy for first-time home buyers under PMAY.",
+    "benefits": "Subsidy up to Rs. 2.67 lakh on home loan",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 1800000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "loan"
+    ],
+    "official_url": "https://pmaymis.gov.in/"
+  },
+  {
+    "id": 50,
+    "name": "Gujarat Mukhyamantri Gruh Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Housing",
+    "description": "Affordable housing scheme for EWS/LIG families in Gujarat.",
+    "benefits": "Subsidized housing units",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 600000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "gujarat"
+    ],
+    "official_url": "https://gujarathousingboard.gujarat.gov.in/"
+  },
+  {
+    "id": 51,
+    "name": "Rajiv Awas Yojana",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Slum redevelopment and affordable housing for slum dwellers.",
+    "benefits": "In-situ housing redevelopment",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "slum"
+    ],
+    "official_url": "https://mohua.gov.in/"
+  },
+  {
+    "id": 52,
+    "name": "Affordable Rental Housing Complexes",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Affordable rental housing for urban migrants and poor.",
+    "benefits": "Subsidized rental housing units",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Migrant Worker",
+        "Urban Poor"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "rental"
+    ],
+    "official_url": "https://arhc.mohua.gov.in/"
+  },
+  {
+    "id": 53,
+    "name": "Indira Awaas Yojana",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Predecessor scheme for housing to rural BPL households (legacy beneficiaries).",
+    "benefits": "Financial assistance for house construction",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "rural",
+      "legacy"
+    ],
+    "official_url": "https://pmayg.nic.in/"
+  },
+  {
+    "id": 54,
+    "name": "PMAY Middle Income Group Scheme",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Interest subsidy for middle income home buyers.",
+    "benefits": "Interest subsidy 3-4% on home loan",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 1800000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "mig"
+    ],
+    "official_url": "https://pmaymis.gov.in/"
+  },
+  {
+    "id": 55,
+    "name": "Deendayal Antyodaya Yojana Housing Support",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Housing support for SHG members below poverty line.",
+    "benefits": "Subsidized housing loan through SHG",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "shg",
+      "women"
+    ],
+    "official_url": "https://nrlm.gov.in/"
+  },
+  {
+    "id": 56,
+    "name": "Gujarat 1 Lakh Housing Scheme for Urban Poor",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Housing",
+    "description": "State housing units allotment for economically weaker urban families.",
+    "benefits": "Allotment of low-cost housing units",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 300000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "gujarat",
+      "urban poor"
+    ],
+    "official_url": "https://gujarathousingboard.gujarat.gov.in/"
+  },
+  {
+    "id": 57,
+    "name": "National Urban Livelihoods Mission Shelter Component",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Night shelters for urban homeless.",
+    "benefits": "Free shelter facilities",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "shelter",
+      "homeless"
+    ],
+    "official_url": "https://nulm.gov.in/"
+  },
+  {
+    "id": 58,
+    "name": "PMAY Light House Projects",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Housing",
+    "description": "Innovative fast-track construction technology housing for EWS.",
+    "benefits": "Ready-to-move EWS housing units",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 300000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "housing",
+      "technology"
+    ],
+    "official_url": "https://pmaymis.gov.in/"
+  },
+  {
+    "id": 59,
+    "name": "Ujjwala Yojana",
+    "ministry": "Ministry of Petroleum",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Free LPG connections to women from BPL households.",
+    "benefits": "Free LPG gas connection with first refill",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "lpg",
+      "women",
+      "bpl"
+    ],
+    "official_url": "https://www.pmuy.gov.in/"
+  },
+  {
+    "id": 60,
+    "name": "Mahila Shakti Kendra",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Empowerment of rural women through community participation.",
+    "benefits": "Skill development, employment & digital literacy support",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women",
+      "empowerment"
+    ],
+    "official_url": "https://wcd.nic.in/schemes/mahila-shakti-kendra-msk"
+  },
+  {
+    "id": 61,
+    "name": "One Stop Centre Scheme",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Support for women affected by violence, providing medical, legal and counselling aid.",
+    "benefits": "Free medical, legal, police & counselling assistance",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women safety"
+    ],
+    "official_url": "https://wcd.nic.in/schemes/one-stop-centre-scheme-1"
+  },
+  {
+    "id": 62,
+    "name": "Working Women Hostel Scheme",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Safe accommodation for working women away from home.",
+    "benefits": "Subsidized hostel accommodation",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Working Woman"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women",
+      "hostel"
+    ],
+    "official_url": "https://wcd.nic.in/schemes/working-women-hostel"
+  },
+  {
+    "id": 63,
+    "name": "Mahila E-Haat",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Online marketing platform for women entrepreneurs.",
+    "benefits": "Free online selling platform",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women",
+      "entrepreneur"
+    ],
+    "official_url": "http://mahilaehaat-rmk.gov.in/"
+  },
+  {
+    "id": 64,
+    "name": "ICDS (Anganwadi Services)",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Supplementary nutrition, health checkup for children and mothers.",
+    "benefits": "Free nutrition, immunization, pre-school education",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 6,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "child",
+      "nutrition"
+    ],
+    "official_url": "https://icds-wcd.nic.in/"
+  },
+  {
+    "id": 65,
+    "name": "Nirbhaya Fund Schemes",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Safety infrastructure and support services for women.",
+    "benefits": "Safety infrastructure & helpline support",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women safety"
+    ],
+    "official_url": "https://wcd.nic.in/schemes/nirbhaya-fund"
+  },
+  {
+    "id": 66,
+    "name": "Gujarat Vahli Dikri Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Women & Child",
+    "description": "Financial assistance for girl child's education and marriage in Gujarat.",
+    "benefits": "Rs. 1,10,000 cumulative benefit",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": 200000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "girl child",
+      "gujarat"
+    ],
+    "official_url": "https://wcd.gujarat.gov.in/"
+  },
+  {
+    "id": 67,
+    "name": "Balika Samriddhi Yojana",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Financial assistance at birth and during schooling of girl child in BPL families.",
+    "benefits": "Birth grant + annual scholarships",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "girl child",
+      "bpl"
+    ],
+    "official_url": "https://wcd.nic.in/"
+  },
+  {
+    "id": 68,
+    "name": "SNEH Scheme Gujarat",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Women & Child",
+    "description": "Nutrition support for adolescent girls in Gujarat.",
+    "benefits": "Free nutrition supplements",
+    "eligibility": {
+      "min_age": 11,
+      "max_age": 19,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "gujarat",
+      "nutrition",
+      "adolescent"
+    ],
+    "official_url": "https://wcd.gujarat.gov.in/"
+  },
+  {
+    "id": 69,
+    "name": "Swadhar Greh Scheme",
+    "ministry": "Ministry of Women & Child Development",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Rehabilitation of women in difficult circumstances.",
+    "benefits": "Shelter, food, clothing & counselling",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women",
+      "rehabilitation"
+    ],
+    "official_url": "https://wcd.nic.in/schemes/swadhar-greh"
+  },
+  {
+    "id": 70,
+    "name": "PM Vaya Vandana Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Women & Child/Pension",
+    "description": "Pension scheme (also open to women) for senior citizens with guaranteed returns.",
+    "benefits": "Guaranteed pension on investment",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "pension",
+      "senior citizen"
+    ],
+    "official_url": "https://www.licindia.in/Products/Pension-Plans/Pradhan-Mantri-Vaya-Vandana-Yojana"
+  },
+  {
+    "id": 71,
+    "name": "Indira Gandhi National Old Age Pension Scheme",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Senior Citizen",
+    "description": "Monthly pension for elderly BPL citizens.",
+    "benefits": "Rs. 200-500 monthly pension",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "pension",
+      "elderly",
+      "bpl"
+    ],
+    "official_url": "https://nsap.nic.in/"
+  },
+  {
+    "id": 72,
+    "name": "Atal Pension Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Senior Citizen/Pension",
+    "description": "Guaranteed pension scheme for unorganized sector workers.",
+    "benefits": "Pension Rs. 1000-5000 per month after 60",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Unorganized Sector Worker"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "pension",
+      "unorganized sector"
+    ],
+    "official_url": "https://npscra.nsdl.co.in/scheme-details.php"
+  },
+  {
+    "id": 73,
+    "name": "Rashtriya Vayoshri Yojana",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Senior Citizen",
+    "description": "Free aids and assistive living devices for senior citizens BPL.",
+    "benefits": "Free walking sticks, hearing aids, wheelchairs etc.",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "elderly",
+      "assistive devices"
+    ],
+    "official_url": "https://socialjustice.gov.in/"
+  },
+  {
+    "id": 74,
+    "name": "Disability Pension Scheme",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Disability",
+    "description": "Monthly pension for persons with severe disability.",
+    "benefits": "Rs. 300-500 monthly pension",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 200000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "pension"
+    ],
+    "official_url": "https://nsap.nic.in/"
+  },
+  {
+    "id": 75,
+    "name": "ADIP Scheme (Assistive Devices)",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Disability",
+    "description": "Assistance to disabled persons for purchase of aids/appliances.",
+    "benefits": "Free/subsidized assistive devices",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 300000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "devices"
+    ],
+    "official_url": "https://disabilityaffairs.gov.in/content/page/adip.php"
+  },
+  {
+    "id": 76,
+    "name": "Deendayal Disabled Rehabilitation Scheme",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Disability",
+    "description": "Rehabilitation support through NGOs for disabled persons.",
+    "benefits": "Free rehabilitation & vocational training",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "rehabilitation"
+    ],
+    "official_url": "https://disabilityaffairs.gov.in/content/page/ddrs.php"
+  },
+  {
+    "id": 77,
+    "name": "National Handicapped Finance Development Corp Loan",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Disability",
+    "description": "Concessional loans for self-employment of persons with disabilities.",
+    "benefits": "Loan up to Rs. 25 lakh at subsidized interest",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "loan"
+    ],
+    "official_url": "https://www.nhfdc.nic.in/"
+  },
+  {
+    "id": 78,
+    "name": "Sugamya Bharat Abhiyan",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Disability",
+    "description": "Accessibility campaign for creating barrier-free environment.",
+    "benefits": "Access to accessible public infrastructure",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "accessibility"
+    ],
+    "official_url": "https://sugamyabharatapp.in/"
+  },
+  {
+    "id": 79,
+    "name": "Gujarat Divyang Sahay Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Disability",
+    "description": "Financial assistance to persons with disabilities in Gujarat.",
+    "benefits": "Monthly assistance Rs. 1000-1500",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": 300000,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "gujarat"
+    ],
+    "official_url": "https://sje.gujarat.gov.in/"
+  },
+  {
+    "id": 80,
+    "name": "National Trust Niramaya Health Scheme",
+    "ministry": "Ministry of Social Justice",
+    "level": "Central",
+    "category": "Disability",
+    "description": "Health insurance for persons with Autism, Cerebral Palsy, MR, Multiple Disability.",
+    "benefits": "Health insurance cover up to Rs. 1 lakh",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": true,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "disability",
+      "health insurance"
+    ],
+    "official_url": "https://thenationaltrust.gov.in/content/scheme/niramaya.php"
+  },
+  {
+    "id": 81,
+    "name": "Senior Citizen Savings Scheme",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Senior Citizen",
+    "description": "High interest savings scheme for senior citizens.",
+    "benefits": "Attractive fixed interest rate on deposit",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "savings",
+      "senior citizen"
+    ],
+    "official_url": "https://www.indiapost.gov.in/Financial/pages/content/post-office-saving-schemes.aspx"
+  },
+  {
+    "id": 82,
+    "name": "Varishtha Pension Bima Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Senior Citizen",
+    "description": "Pension scheme providing assured returns to elderly.",
+    "benefits": "Guaranteed monthly pension",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "pension",
+      "senior citizen"
+    ],
+    "official_url": "https://www.licindia.in/"
+  },
+  {
+    "id": 83,
+    "name": "PM Jan Dhan Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Universal access to banking with zero-balance savings account.",
+    "benefits": "Free bank account, RuPay card, accident insurance",
+    "eligibility": {
+      "min_age": 10,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "banking",
+      "financial inclusion"
+    ],
+    "official_url": "https://pmjdy.gov.in/"
+  },
+  {
+    "id": 84,
+    "name": "PM Jeevan Jyoti Bima Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Insurance",
+    "description": "Life insurance scheme with low annual premium.",
+    "benefits": "Rs. 2 lakh life cover at Rs. 436/year premium",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 50,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "insurance",
+      "life"
+    ],
+    "official_url": "https://www.jansuraksha.gov.in/"
+  },
+  {
+    "id": 85,
+    "name": "PM Suraksha Bima Yojana",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Insurance",
+    "description": "Accidental insurance scheme at very low premium.",
+    "benefits": "Rs. 2 lakh accident cover at Rs. 20/year premium",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 70,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "insurance",
+      "accident"
+    ],
+    "official_url": "https://www.jansuraksha.gov.in/"
+  },
+  {
+    "id": 86,
+    "name": "PM Vaya Vandana Yojana - Finance",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Financial product for senior citizen income security.",
+    "benefits": "Guaranteed pension on lump sum investment",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "finance",
+      "senior citizen"
+    ],
+    "official_url": "https://www.licindia.in/"
+  },
+  {
+    "id": 87,
+    "name": "Sovereign Gold Bond Scheme",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Government securities denominated in gold for investors.",
+    "benefits": "Interest + market-linked gold value returns",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "investment",
+      "gold"
+    ],
+    "official_url": "https://www.rbi.org.in/"
+  },
+  {
+    "id": 88,
+    "name": "National Pension System (NPS)",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Pension",
+    "description": "Voluntary, defined contribution pension scheme.",
+    "benefits": "Market-linked retirement corpus with tax benefit",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 70,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "pension",
+      "retirement"
+    ],
+    "official_url": "https://npscra.nsdl.co.in/"
+  },
+  {
+    "id": 89,
+    "name": "Stand Up India Women Entrepreneur Loan",
+    "ministry": "Ministry of Finance",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Bank loan facility exclusively promoting women entrepreneurs.",
+    "benefits": "Loan between Rs. 10 lakh to Rs. 1 crore",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "women",
+      "entrepreneur",
+      "loan"
+    ],
+    "official_url": "https://www.standupmitra.in/"
+  },
+  {
+    "id": 90,
+    "name": "Varishtha Nagrik Kalyan Yojana Gujarat",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Senior Citizen",
+    "description": "State welfare scheme for senior citizens of Gujarat.",
+    "benefits": "Concessions in travel, healthcare & utility bills",
+    "eligibility": {
+      "min_age": 60,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "senior citizen",
+      "gujarat"
+    ],
+    "official_url": "https://sje.gujarat.gov.in/"
+  },
+  {
+    "id": 91,
+    "name": "Credit Guarantee Fund Scheme for MSE",
+    "ministry": "Ministry of MSME",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Collateral-free credit to micro and small enterprises.",
+    "benefits": "Loan guarantee cover up to Rs. 2 crore",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Entrepreneur",
+        "MSME Owner"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "msme",
+      "credit"
+    ],
+    "official_url": "https://www.cgtmse.in/"
+  },
+  {
+    "id": 92,
+    "name": "Interest Subvention Scheme for MSMEs",
+    "ministry": "Ministry of MSME",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Interest subsidy on incremental credit for MSMEs.",
+    "benefits": "2% interest subvention on loans",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "MSME Owner"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "msme",
+      "subsidy"
+    ],
+    "official_url": "https://msme.gov.in/"
+  },
+  {
+    "id": 93,
+    "name": "PM Vishwakarma Yojana",
+    "ministry": "Ministry of MSME",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Support for traditional artisans and craftspeople.",
+    "benefits": "Toolkit incentive + collateral-free loan up to Rs. 3 lakh",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Artisan",
+        "Craftsperson"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "artisan",
+      "loan"
+    ],
+    "official_url": "https://pmvishwakarma.gov.in/"
+  },
+  {
+    "id": 94,
+    "name": "PM Street Vendor Digital Payment Incentive",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "level": "Central",
+    "category": "Financial Inclusion",
+    "description": "Cashback incentive to street vendors for digital transactions.",
+    "benefits": "Monthly cashback up to Rs. 100",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Street Vendor"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "street vendor",
+      "digital payment"
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in/"
+  },
+  {
+    "id": 95,
+    "name": "One Nation One Ration Card",
+    "ministry": "Ministry of Food & Consumer Affairs",
+    "level": "Central",
+    "category": "Food Security",
+    "description": "Portability of ration card benefits across India.",
+    "benefits": "Subsidized foodgrains from any FPS in India",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "food security",
+      "ration"
+    ],
+    "official_url": "https://nfsa.gov.in/"
+  },
+  {
+    "id": 96,
+    "name": "PM Ujjwala 2.0",
+    "ministry": "Ministry of Petroleum",
+    "level": "Central",
+    "category": "Women & Child",
+    "description": "Extension of LPG scheme covering migrant families without address proof.",
+    "benefits": "Free LPG connection + first refill + stove",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "lpg",
+      "migrant",
+      "women"
+    ],
+    "official_url": "https://www.pmuy.gov.in/"
+  },
+  {
+    "id": 97,
+    "name": "Digital India Land Records Modernization",
+    "ministry": "Ministry of Rural Development",
+    "level": "Central",
+    "category": "Governance",
+    "description": "Digitization of land records for transparency.",
+    "benefits": "Free digital land record access",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Landowner"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "land records",
+      "digital"
+    ],
+    "official_url": "https://dilrmp.gov.in/"
+  },
+  {
+    "id": 98,
+    "name": "Gujarat Kisan Parivahan Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Agriculture",
+    "description": "Subsidy on vehicles for farmers to transport produce.",
+    "benefits": "Subsidy on purchase of transport vehicle",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": true,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "farmer",
+      "gujarat",
+      "transport"
+    ],
+    "official_url": "https://ikhedut.gujarat.gov.in/"
+  },
+  {
+    "id": 99,
+    "name": "Digital Saksharta Abhiyan (DISHA)",
+    "ministry": "Ministry of Electronics & IT",
+    "level": "Central",
+    "category": "Education",
+    "description": "Digital literacy training for rural households.",
+    "benefits": "Free digital literacy training & certification",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Any",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "All India"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": false,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": false
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "digital literacy",
+      "rural"
+    ],
+    "official_url": "https://www.pmgdisha.in/"
+  },
+  {
+    "id": 100,
+    "name": "Gujarat Vidyalaxmi Bond Yojana",
+    "ministry": "Govt of Gujarat",
+    "level": "State",
+    "category": "Education",
+    "description": "Education bond scheme for girl child of BPL families in Gujarat.",
+    "benefits": "Bond maturing to Rs. 25000-50000 for education",
+    "eligibility": {
+      "min_age": 0,
+      "max_age": 100,
+      "gender": "Female",
+      "income_max": null,
+      "social_category": [
+        "General",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS"
+      ],
+      "states": [
+        "Gujarat"
+      ],
+      "occupation": [
+        "Any"
+      ],
+      "education": [
+        "Any"
+      ],
+      "disability_required": false,
+      "bpl_only": true,
+      "student_only": false,
+      "farmer_only": false,
+      "women_only": true
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Bank Passbook"
+    ],
+    "apply_mode": "Online via official portal / CSC center",
+    "tags": [
+      "girl child",
+      "gujarat",
+      "bpl",
+      "education"
+    ],
+    "official_url": "https://wcd.gujarat.gov.in/"
+  }
+]

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yojana Sathi — Government Scheme Eligibility Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14213D;
+    --saffron:#FF6B35;
+    --gold:#FFB627;
+    --teal:#06A77D;
+    --cream:#FFF9F0;
+    --card:#FFFFFF;
+    --rose:#E63946;
+    --shadow: 0 10px 28px rgba(20,33,61,.10);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);}
+  h1,h2,h3,.brand{font-family:'Baloo 2',sans-serif;}
+
+  /* ---------- Header ---------- */
+  header{
+    background:linear-gradient(120deg,var(--ink) 0%, #1f2d55 60%, var(--saffron) 160%);
+    color:#fff; padding:22px 6vw 60px; position:relative; overflow:hidden;
+  }
+  header::after{
+    content:""; position:absolute; right:-60px; top:-60px; width:280px;height:280px;
+    background:radial-gradient(circle, var(--gold) 0%, transparent 70%); opacity:.35;
+  }
+  .topbar{display:flex; align-items:center; justify-content:space-between; position:relative; z-index:2;}
+  .brand{font-size:22px; font-weight:800; display:flex; gap:10px; align-items:center;}
+  .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--gold);display:inline-block;}
+  nav{display:flex; gap:6px; background:rgba(255,255,255,.12); padding:5px; border-radius:999px;}
+  nav button{
+    border:none; background:transparent; color:#fff; padding:9px 18px; border-radius:999px;
+    font-family:'Inter'; font-weight:600; font-size:14px; cursor:pointer; transition:.2s;
+  }
+  nav button.active{background:#fff; color:var(--ink);}
+  .hero{position:relative; z-index:2; margin-top:34px; max-width:640px;}
+  .hero h1{font-size:clamp(28px,4vw,42px); line-height:1.15; margin:0 0 10px;}
+  .hero p{font-size:16px; opacity:.9; margin:0 0 20px; line-height:1.6;}
+  .stat-row{display:flex; gap:28px; margin-top:26px; flex-wrap:wrap;}
+  .stat{background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.25); padding:12px 18px; border-radius:14px; min-width:110px;}
+  .stat b{display:block; font-size:26px; font-family:'Baloo 2';}
+  .stat span{font-size:12px; opacity:.85;}
+
+  main{max-width:1100px; margin:-34px auto 60px; padding:0 6vw; position:relative; z-index:3;}
+
+  /* ---------- Form card ---------- */
+  .panel{background:var(--card); border-radius:20px; box-shadow:var(--shadow); padding:30px; margin-bottom:26px;}
+  .panel h2{margin:0 0 4px; font-size:22px;}
+  .panel .sub{color:#5b6478; font-size:14px; margin-bottom:22px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px;}
+  label{font-size:13px; font-weight:600; color:var(--ink); display:block; margin-bottom:6px;}
+  input,select{
+    width:100%; padding:11px 12px; border-radius:10px; border:2px solid #eee0d0; background:#fffdf9;
+    font-family:'Inter'; font-size:14px; color:var(--ink); transition:.15s;
+  }
+  input:focus,select:focus{outline:none; border-color:var(--saffron);}
+  .toggles{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;}
+  .chip-toggle{
+    display:flex; align-items:center; gap:8px; background:#fff4e6; border:2px solid #ffe1bd; color:var(--ink);
+    padding:9px 14px; border-radius:999px; font-size:13px; font-weight:600; cursor:pointer; user-select:none; transition:.15s;
+  }
+  .chip-toggle.on{background:var(--teal); border-color:var(--teal); color:#fff;}
+  .cta-row{display:flex; justify-content:flex-end; margin-top:24px;}
+  button.primary{
+    background:linear-gradient(120deg,var(--saffron),var(--rose)); color:#fff; border:none; font-weight:700;
+    font-family:'Inter'; padding:14px 30px; border-radius:12px; font-size:15px; cursor:pointer; box-shadow:0 8px 18px rgba(230,57,70,.3);
+    transition:.15s;
+  }
+  button.primary:hover{transform:translateY(-2px);}
+  button.primary:disabled{opacity:.6; cursor:progress; transform:none;}
+
+  /* ---------- Results ---------- */
+  #resultsWrap{display:none;}
+  .summary-strip{display:flex; gap:14px; margin-bottom:20px; flex-wrap:wrap;}
+  .sum-card{flex:1; min-width:150px; border-radius:16px; padding:16px 18px; color:#fff; box-shadow:var(--shadow);}
+  .sum-card b{display:block; font-size:28px; font-family:'Baloo 2';}
+  .sum-card span{font-size:13px; opacity:.9;}
+  .sum-card.eligible{background:linear-gradient(135deg,var(--teal),#04916a);}
+  .sum-card.partial{background:linear-gradient(135deg,var(--gold),#e8a10f);}
+  .sum-card.no{background:linear-gradient(135deg,#8a94a6,#5b6478);}
+
+  .filter-row{display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 20px;}
+  .filter-row button{
+    border:2px solid #eee; background:#fff; padding:7px 15px; border-radius:999px; font-size:13px; font-weight:600;
+    cursor:pointer; color:var(--ink);
+  }
+  .filter-row button.active{background:var(--ink); color:#fff; border-color:var(--ink);}
+
+  .scheme-card{
+    background:#fff; border-radius:16px; padding:18px 20px; margin-bottom:14px; box-shadow:var(--shadow);
+    border-left:7px solid #ccc; cursor:pointer; transition:.15s;
+  }
+  .scheme-card:hover{transform:translateX(3px);}
+  .scheme-card.Eligible{border-left-color:var(--teal);}
+  .scheme-card.Partially{border-left-color:var(--gold);}
+  .scheme-card.Not{border-left-color:#c2c9d6;}
+  .sc-top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px; flex-wrap:wrap;}
+  .sc-top h3{margin:0 0 4px; font-size:17px;}
+  .badge{font-size:11px; font-weight:700; padding:4px 10px; border-radius:999px; white-space:nowrap;}
+  .badge.Eligible{background:#e2f7ee; color:var(--teal);}
+  .badge.Partially{background:#fff3d9; color:#a8760a;}
+  .badge.Not{background:#f1f2f5; color:#767d8c;}
+  .tag-line{font-size:12px; color:#8a94a6; margin:4px 0 8px;}
+  .explain{font-size:13.5px; color:#3c4457; line-height:1.5; margin:8px 0 0;}
+  .score-bar{height:6px; border-radius:4px; background:#eee; margin-top:10px; overflow:hidden;}
+  .score-fill{height:100%; background:linear-gradient(90deg,var(--saffron),var(--teal));}
+  .details{display:none; margin-top:12px; padding-top:12px; border-top:1px dashed #e6e2da; font-size:13px; color:#4a536a;}
+  .details.show{display:block;}
+  .details b{color:var(--ink);}
+  .official-link{
+    display:inline-flex; align-items:center; gap:6px; margin-top:10px; font-size:12.5px; font-weight:700;
+    color:#fff; background:var(--ink); padding:7px 14px; border-radius:999px; text-decoration:none;
+  }
+  .official-link:hover{background:var(--saffron);}
+  .cat-group{margin:28px 0 8px;}
+  .cat-group h3{
+    font-size:15px; margin:0 0 12px; display:flex; align-items:center; gap:10px; color:var(--ink);
+  }
+  .cat-group h3 .count{background:var(--gold); color:var(--ink); font-size:12px; font-weight:800; padding:2px 10px; border-radius:999px;}
+  .cat-group h3::before{content:""; width:6px; height:22px; background:var(--saffron); border-radius:4px; display:inline-block;}
+  .empty-state{text-align:center; padding:50px 20px; color:#8a94a6;}
+  .empty-state h3{color:var(--ink); margin-bottom:6px;}
+
+  /* ---------- Browse tab ---------- */
+  #browseView{display:none;}
+  .search-bar{display:flex; gap:10px; margin-bottom:16px;}
+  .search-bar input{flex:1;}
+  .cat-chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px;}
+  .cat-chips button{border:2px solid #eee0d0; background:#fff; padding:7px 14px; border-radius:999px; font-size:12.5px; font-weight:600; cursor:pointer;}
+  .cat-chips button.active{background:var(--saffron); color:#fff; border-color:var(--saffron);}
+  .browse-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:14px;}
+  .b-card{background:#fff; border-radius:14px; padding:16px; box-shadow:var(--shadow); border-top:4px solid var(--gold);}
+  .b-card h4{margin:0 0 6px; font-size:15px;}
+  .b-card p{font-size:12.5px; color:#5b6478; margin:0 0 8px; line-height:1.5;}
+  .b-card .lvl{font-size:11px; font-weight:700; color:var(--ink); background:#fff4e6; display:inline-block; padding:3px 9px; border-radius:8px; margin-bottom:8px;}
+
+  footer{text-align:center; padding:26px; font-size:12.5px; color:#8a94a6;}
+  .loader{display:flex; align-items:center; gap:10px; justify-content:center; padding:30px; color:#8a94a6;}
+  .spin{width:20px;height:20px;border:3px solid #eee;border-top-color:var(--saffron);border-radius:50%;animation:spin 0.8s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  @media(max-width:640px){ nav{display:none;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="brand"><span class="dot"></span>Yojana Sathi</div>
+    <nav>
+      <button class="active" data-view="check">Check Eligibility</button>
+      <button data-view="browse">Browse All Schemes</button>
+    </nav>
+  </div>
+  <div class="hero">
+    <h1>Find every government scheme you actually qualify for.</h1>
+    <p>An AI reasoning agent checks your profile against 100 real Central &amp; State schemes — instantly, transparently, and without storing your data.</p>
+    <div class="stat-row">
+      <div class="stat"><b>100</b><span>Schemes covered</span></div>
+      <div class="stat"><b>11</b><span>Categories</span></div>
+      <div class="stat"><b>&lt;1s</b><span>Reasoning time</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ CHECK ELIGIBILITY VIEW ============ -->
+  <section id="checkView">
+    <div class="panel">
+      <h2>Tell us about yourself</h2>
+      <div class="sub">Nothing here is saved on any server — it's used only for this one check.</div>
+      <div class="grid">
+        <div><label>Age</label><input type="number" id="f_age" placeholder="e.g. 22" min="0" max="120"></div>
+        <div><label>Gender</label>
+          <select id="f_gender"><option value="">Select</option><option>Male</option><option>Female</option><option>Transgender</option></select>
+        </div>
+        <div><label>Annual family income (₹)</label><input type="number" id="f_income" placeholder="e.g. 150000"></div>
+        <div><label>Social category</label>
+          <select id="f_cat"><option value="">Select</option><option>General</option><option>OBC</option><option>SC</option><option>ST</option><option>EWS</option></select>
+        </div>
+        <div><label>State</label><input type="text" id="f_state" placeholder="e.g. Gujarat"></div>
+        <div><label>Occupation</label><input type="text" id="f_occ" placeholder="e.g. Student, Farmer, Entrepreneur"></div>
+        <div><label>Education level</label>
+          <select id="f_edu"><option value="">Select</option><option>Class 9-12</option><option>Class 8 pass</option><option>Diploma</option><option>Undergraduate</option><option>Postgraduate</option><option>M.Phil</option><option>PhD</option><option>Professional Degree</option></select>
+        </div>
+      </div>
+      <div class="toggles">
+        <div class="chip-toggle" data-flag="f_disability">♿ Person with disability</div>
+        <div class="chip-toggle" data-flag="f_bpl">🪪 BPL card holder</div>
+        <div class="chip-toggle" data-flag="f_student">🎓 Currently a student</div>
+        <div class="chip-toggle" data-flag="f_farmer">🌾 Farmer / landholder</div>
+      </div>
+      <div class="cta-row">
+        <button class="primary" id="checkBtn">✨ Check my eligibility</button>
+      </div>
+    </div>
+
+    <div id="loading" class="loader" style="display:none;"><div class="spin"></div> AI agent is reasoning over 100 schemes…</div>
+
+    <div id="resultsWrap">
+      <div class="summary-strip">
+        <div class="sum-card eligible"><b id="sumElig">0</b><span>Eligible now</span></div>
+        <div class="sum-card partial"><b id="sumPartial">0</b><span>Partially eligible</span></div>
+        <div class="sum-card no"><b id="sumNo">0</b><span>Not eligible</span></div>
+      </div>
+      <div class="filter-row" id="statusFilter">
+        <button data-f="Eligible" class="active">✅ Eligible (by category)</button>
+        <button data-f="Partially">🟡 Partial</button>
+        <button data-f="Not">⚪ Not eligible</button>
+        <button data-f="all">All</button>
+      </div>
+      <div id="resultsList"></div>
+    </div>
+  </section>
+
+  <!-- ============ BROWSE VIEW ============ -->
+  <section id="browseView">
+    <div class="panel">
+      <h2>All 100 Schemes</h2>
+      <div class="sub">Browse the full catalogue used by the AI agent.</div>
+      <div class="search-bar">
+        <input type="text" id="searchBox" placeholder="Search schemes… e.g. scholarship, farmer, women">
+      </div>
+      <div class="cat-chips" id="catChips"></div>
+      <div class="browse-grid" id="browseGrid"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Built for Subject 504 — AI Application using Opensource Tools · Rule-based reasoning agent + optional open-source LLM (Ollama) explanation layer · Responsible AI: Fairness · Transparency · Privacy · Safety
+</footer>
+
+<script>
+const API = "http://127.0.0.1:8000";
+
+// -------- Nav --------
+document.querySelectorAll('nav button').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    const v=b.dataset.view;
+    document.getElementById('checkView').style.display = v==='check' ? 'block':'none';
+    document.getElementById('browseView').style.display = v==='browse' ? 'block':'none';
+    if(v==='browse') loadBrowse();
+  };
+});
+
+// -------- Toggle chips --------
+document.querySelectorAll('.chip-toggle').forEach(c=>{
+  c.onclick=()=>c.classList.toggle('on');
+});
+function chipOn(id){ return document.querySelector(`.chip-toggle[data-flag="${id}"]`).classList.contains('on'); }
+
+// -------- Check eligibility --------
+let lastResults = {eligible_schemes:[], partially_eligible_schemes:[], not_eligible_schemes:[]};
+
+document.getElementById('checkBtn').onclick = async ()=>{
+  const profile = {
+    age: document.getElementById('f_age').value ? parseInt(document.getElementById('f_age').value) : null,
+    gender: document.getElementById('f_gender').value || null,
+    annual_income: document.getElementById('f_income').value ? parseInt(document.getElementById('f_income').value) : null,
+    social_category: document.getElementById('f_cat').value || null,
+    state: document.getElementById('f_state').value || null,
+    occupation: document.getElementById('f_occ').value || null,
+    education: document.getElementById('f_edu').value || null,
+    disability: chipOn('f_disability'),
+    bpl: chipOn('f_bpl'),
+    student: chipOn('f_student'),
+    farmer: chipOn('f_farmer'),
+  };
+
+  const btn = document.getElementById('checkBtn');
+  btn.disabled = true; btn.textContent = "Checking…";
+  document.getElementById('loading').style.display='flex';
+  document.getElementById('resultsWrap').style.display='none';
+
+  try{
+    const res = await fetch(`${API}/api/check-eligibility`, {
+      method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(profile)
+    });
+    if(!res.ok) throw new Error('API error');
+    const data = await res.json();
+    lastResults = data;
+    document.getElementById('sumElig').textContent = data.summary.eligible_count;
+    document.getElementById('sumPartial').textContent = data.summary.partially_eligible_count;
+    document.getElementById('sumNo').textContent = data.summary.not_eligible_count;
+    document.querySelectorAll('#statusFilter button').forEach(x=>x.classList.remove('active'));
+    document.querySelector('#statusFilter button[data-f="Eligible"]').classList.add('active');
+    renderResults('Eligible');
+    document.getElementById('resultsWrap').style.display='block';
+  }catch(e){
+    document.getElementById('resultsList').innerHTML =
+      `<div class="empty-state"><h3>Couldn't reach the backend</h3><p>Make sure the FastAPI server is running: <code>uvicorn main:app --reload</code> on port 8000.</p></div>`;
+    document.getElementById('resultsWrap').style.display='block';
+  }finally{
+    document.getElementById('loading').style.display='none';
+    btn.disabled=false; btn.textContent="✨ Check my eligibility";
+  }
+};
+
+document.querySelectorAll('#statusFilter button').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('#statusFilter button').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    renderResults(b.dataset.f);
+  };
+});
+
+function schemeCardHTML(r, i, statusClass){
+  return `
+    <div class="scheme-card ${statusClass}">
+      <div class="sc-top">
+        <div>
+          <h3>${r.scheme_name}</h3>
+          <div class="tag-line">${r.category} · ${r.level}</div>
+        </div>
+        <span class="badge ${statusClass}">${r.status}</span>
+      </div>
+      <div class="score-bar"><div class="score-fill" style="width:${r.match_score}%"></div></div>
+      <p class="explain">${r.explanation}</p>
+      <div class="details" id="det-${i}-${statusClass}">
+        <p><b>Benefits:</b> ${r.benefits}</p>
+        <p><b>Apply via:</b> ${r.apply_mode}</p>
+        <p><b>Documents required:</b> ${r.documents_required.join(', ')}</p>
+        ${r.failed_criteria.length ? `<p><b>Criteria not met:</b> ${r.failed_criteria.join(', ')}</p>`:''}
+        <a class="official-link" href="${r.official_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">🔗 Official scheme website</a>
+      </div>
+    </div>`;
+}
+
+function renderResults(filter){
+  const all = [
+    ...lastResults.eligible_schemes,
+    ...lastResults.partially_eligible_schemes,
+    ...lastResults.not_eligible_schemes,
+  ];
+  const list = filter==='all' ? all : all.filter(r=>r.status.startsWith(filter));
+  const el = document.getElementById('resultsList');
+  if(list.length===0){ el.innerHTML = `<div class="empty-state"><h3>No schemes here</h3><p>Try another filter.</p></div>`; return; }
+
+  // Category-wise grouping: always group "Eligible" results by category so the
+  // citizen instantly sees which life-areas (Education, Health, Agriculture...)
+  // they have wins in. Partial/Not-eligible/All-filter stay as a flat ranked list.
+  if(filter === 'Eligible'){
+    const groups = {};
+    list.forEach(r=>{ (groups[r.category] = groups[r.category] || []).push(r); });
+    const cats = Object.keys(groups).sort();
+    el.innerHTML = cats.map(cat=>{
+      const items = groups[cat];
+      const cards = items.map((r,i)=>schemeCardHTML(r, i, 'Eligible')).join('');
+      return `<div class="cat-group"><h3>${cat} <span class="count">${items.length}</span></h3>${cards}</div>`;
+    }).join('');
+  } else {
+    el.innerHTML = list.map((r,i)=>{
+      const statusClass = r.status.split(' ')[0];
+      return schemeCardHTML(r, i, statusClass);
+    }).join('');
+  }
+
+  // attach click-to-expand (re-bind since innerHTML replaced)
+  document.querySelectorAll('.scheme-card').forEach((card)=>{
+    card.onclick = ()=>{
+      const d = card.querySelector('.details');
+      d.classList.toggle('show');
+    };
+  });
+}
+
+// -------- Browse all schemes --------
+let allSchemesCache = null;
+async function loadBrowse(){
+  if(!allSchemesCache){
+    try{
+      const res = await fetch(`${API}/api/schemes`);
+      const data = await res.json();
+      allSchemesCache = data.schemes;
+      buildCategoryChips();
+    }catch(e){
+      document.getElementById('browseGrid').innerHTML = `<div class="empty-state"><h3>Couldn't reach the backend</h3><p>Start the FastAPI server first.</p></div>`;
+      return;
+    }
+  }
+  renderBrowse(allSchemesCache);
+}
+
+function buildCategoryChips(){
+  const cats = ['All', ...new Set(allSchemesCache.map(s=>s.category))];
+  document.getElementById('catChips').innerHTML = cats.map((c,i)=>
+    `<button class="${i===0?'active':''}" data-c="${c}">${c}</button>`
+  ).join('');
+  document.querySelectorAll('#catChips button').forEach(b=>{
+    b.onclick=()=>{
+      document.querySelectorAll('#catChips button').forEach(x=>x.classList.remove('active'));
+      b.classList.add('active');
+      filterBrowse();
+    };
+  });
+}
+
+function filterBrowse(){
+  const activeCat = document.querySelector('#catChips button.active').dataset.c;
+  const q = document.getElementById('searchBox').value.toLowerCase();
+  let list = allSchemesCache;
+  if(activeCat!=='All') list = list.filter(s=>s.category===activeCat);
+  if(q) list = list.filter(s=> s.name.toLowerCase().includes(q) || s.description.toLowerCase().includes(q) || s.tags.some(t=>t.includes(q)));
+  renderBrowse(list);
+}
+document.getElementById('searchBox').addEventListener('input', filterBrowse);
+
+function renderBrowse(list){
+  const grid = document.getElementById('browseGrid');
+  if(list.length===0){ grid.innerHTML = `<div class="empty-state"><h3>No schemes found</h3></div>`; return; }
+  grid.innerHTML = list.map(s=>`
+    <div class="b-card">
+      <span class="lvl">${s.level}</span>
+      <h4>${s.name}</h4>
+      <p>${s.description}</p>
+      <p style="color:var(--teal); font-weight:600;">💡 ${s.benefits}</p>
+      <a class="official-link" href="${s.official_url}" target="_blank" rel="noopener">🔗 Official website</a>
+    </div>
+  `).join('');
+}
+</script>
+</body>
+</html>
